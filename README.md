@@ -4,6 +4,16 @@ A personalized neighborhood and property recommendation website for Riyadh (IT 4
 
 The whole website is in `diyara.zip`. It contains one folder, `diyara/`.
 
+## Technology Used
+- PHP 8
+- MySql 5.7
+- HTML
+- CSS
+- JavaScript
+- Apache(MAMP)
+- phpMyAdmin
+
+
 ## Requirements
 
 - MAMP (tested with MAMP 5.0.7, PHP 8, MySQL 5.7). Apache runs on port 8888 and MySQL on port 8889, with user `root` and password `root`.
@@ -32,3 +42,11 @@ All four files are safe to import more than once.
 ## Data
 
 The data sources, the cleaning steps and the scripts are described in `diyara/data/README.md`.
+
+## Troubleshooting
+
+* Make sure Apache and MySQL are running in MAMP.
+* Verify that Apache is using port 8888 and MySQL is using port 8889.
+* Make sure all SQL files have been imported into the correct database (diyara_db).
+* If MySQL is running on a different port, update the DIYARA_DB_PORT environment variable as described in db.php.
+* If the website does not load, check the MAMP document root and ensure the diyara folder is located inside htdocs.
