@@ -2,7 +2,7 @@
 
 A personalized neighborhood and property recommendation website for Riyadh (IT 496 Graduation Project, King Saud University).
 
-The whole website is in `diyara.zip`. It contains one folder, `diyara/`.
+The whole website is in `diyara(2).zip`. It contains one folder, `diyara/`.
 
 ## Technology Used
 - PHP 8
