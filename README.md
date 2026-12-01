@@ -21,7 +21,7 @@ The whole website is in `diyara(2).zip`. It contains one folder, `diyara/`.
 
 ## Setup
 
-1. Unzip `diyara.zip` and copy the `diyara` folder into MAMP's `htdocs` folder.
+1. Unzip `diyara(2).zip` and copy the `diyara` folder into MAMP's `htdocs` folder.
 2. Start MAMP and open phpMyAdmin.
 3. Import these SQL files **in this order**:
    1. `diyara/data/diyara_schema.sql`: creates the `diyara_db` database and the `users`, `lifestyle_preferences` and `housing_preferences` tables.
