@@ -50,3 +50,9 @@ The data sources, the cleaning steps and the scripts are described in `diyara/da
 * Make sure all SQL files have been imported into the correct database (diyara_db).
 * If MySQL is running on a different port, update the DIYARA_DB_PORT environment variable as described in db.php.
 * If the website does not load, check the MAMP document root and ensure the diyara folder is located inside htdocs.
+
+  ##Authors
+Amal alenazi 445201239
+Maria Alshamrani 445202990
+Ryoof alhuwaidi 443200970
+Leen almoqhim 445204203
