@@ -53,7 +53,7 @@ The data sources, the cleaning steps and the scripts are described in `diyara/da
 
 
 ## Authors
-Amal alenazi 445201239
-Maria Alshamrani 445202990
-Ryoof alhuwaidi 443200970
-Leen almoqhim 445204203
+• Amal alenazi 445201239
+• Maria Alshamrani 445202990
+• Ryoof alhuwaidi 443200970
+• Leen almoqhim 445204203
